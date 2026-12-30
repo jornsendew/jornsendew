@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Dew Mena Jornsen 👋
 
-<!--
-**jornsendew/jornsendew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Sc. Artificial Intelligence Student** at Miva Open University • **Visual Designer & Animator**
 
-Here are some ideas to get you started:
+I live at the intersection of **code, AI, and visual storytelling**. When I'm not studying machine learning fundamentals or building web apps, I'm designing brand identities and creating 2D storytime animations under **DeMine**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Currently Focusing On (2027)
+- 📚 Building hands-on Python & AI projects alongside my B.Sc. coursework
+- 🛠️ Developing **Anchor** (upcoming productivity/personal app)
+- 🌐 Shipping my personal portfolio website
+
+---
+
+### 🧰 Tools & Stack
+- **Code & Data:** Python, NumPy, Pandas, React, TypeScript, HTML/CSS
+- **Design & Visuals:** Adobe Illustrator, Photoshop, Figma, Blender, After Effects
+
+---
+
+### 📫 Connect With Me
+- 🎨 **Portfolio / Brand:** [Coming Soon]
+- 💼 **LinkedIn:** https://www.linkedin.com/in/dew-jornsen-b31031290/
+- 📺 **YouTube / Instagram:** https://www.instagram.com/dewjornsen/?hl=en
